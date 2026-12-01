@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smeech Unlocker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&display=swap">
+<style>
+/* VOICE: a fast in-game helper, dense and calm; no decoration that slows a glance.
+   IDEA: a festival wristband / setlist: your units are the lineup, each board is a setlist to play.
+   PICTURE: the live result list itself, large, beside the picker.
+   COLOUR and TYPE: stage night #12101a, prismatic accent #ff4fa3 → #7c5cff, TFT cost colours; Figtree.
+   LAYOUT: picker column left (sticky), results right; stacks below 900px. */
+:root{color-scheme:dark;--bg:#12101a;--panel:#1c1927;--line:#2e2a3d;--ink:#f3f0fa;--dim:#a49fb8;--acc:#ff4fa3;--acc2:#7c5cff;
+--c1:#9aa4af;--c2:#22c55e;--c3:#3b82f6;--c4:#b05cff;--c5:#f5b301;--c7:#ff4fa3}
+:root[data-theme=light]{color-scheme:light;--bg:#f6f4fb;--panel:#fff;--line:#e2ddef;--ink:#1a1625;--dim:#615a78}
+@media (prefers-color-scheme:light){:root:not([data-theme=dark]){--bg:#f6f4fb;--panel:#fff;--line:#e2ddef;--ink:#1a1625;--dim:#615a78;color-scheme:light}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+header{padding:18px max(3vw,14px) 12px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:baseline;border-bottom:1px solid var(--line);
+background:linear-gradient(90deg,color-mix(in srgb,var(--acc) 18%,transparent),color-mix(in srgb,var(--acc2) 14%,transparent) 60%,transparent)}
+h1{margin:0;font-size:clamp(24px,3vw,34px);line-height:1.05;font-weight:800}
+header p{margin:0;color:var(--dim);flex:1 1 300px}
+.lang{display:flex;gap:4px}
+button,select,input{font:inherit;color:inherit}
+.btn{min-height:36px;padding:4px 12px;border-radius:8px;border:1px solid var(--line);background:var(--panel);cursor:pointer}
+.btn[aria-pressed=true]{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 20%,var(--panel))}
+.btn:focus-visible,select:focus-visible,input:focus-visible,.ch:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+main{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:18px;padding:16px max(3vw,14px) 40px;max-width:1500px;margin:auto}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}}
+.side{display:flex;flex-direction:column;gap:12px}
+@media(min-width:901px){.side{position:sticky;top:10px;align-self:start;max-height:calc(100vh - 20px);overflow:auto;padding-right:4px}}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px}
+.box h2{margin:0 0 8px;font-size:15px;font-weight:700;display:flex;justify-content:space-between;gap:8px}
+.box h2 small{color:var(--dim);font-weight:500}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+input[type=search],select{width:100%;min-height:40px;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);font-size:16px}
+.cost{margin-top:8px}.cost b{display:block;font-size:12px;color:var(--dim);font-weight:600;margin-bottom:3px}
+.ch{border:1px solid var(--line);border-left:4px solid var(--c);background:var(--bg);border-radius:7px;padding:3px 8px;min-height:32px;cursor:pointer;font-size:14px;display:inline-flex;align-items:center;gap:4px}
+.ch[aria-pressed=true]{background:color-mix(in srgb,var(--c) 30%,var(--bg));border-color:var(--c)}
+.ch.target{box-shadow:inset 0 0 0 2px var(--acc2)}
+.ch .lk{font-size:11px;color:var(--dim)}
+.pill{display:inline-flex;align-items:center;gap:4px;padding:2px 9px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-size:13px}
+.pill button{border:0;background:none;cursor:pointer;color:var(--dim);padding:0 2px;font-size:15px}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.status{font-size:20px;font-weight:800;margin:0 0 4px}
+.sub{color:var(--dim);margin:0 0 12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.card.locked{border-style:dashed}
+.ct{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.ct b{font-size:17px}.ct span{color:var(--dim);font-size:13px;white-space:nowrap}
+.u{display:flex;flex-wrap:wrap;gap:5px}
+.u span{border-left:4px solid var(--c);background:var(--bg);border-radius:6px;padding:2px 7px;font-size:13px}
+.u span.buy{background:color-mix(in srgb,var(--acc) 22%,var(--bg));font-weight:700}
+.tr{display:flex;flex-wrap:wrap;gap:4px}
+.tr span{font-size:12px;padding:1px 7px;border-radius:999px;background:color-mix(in srgb,var(--acc2) 22%,var(--bg))}
+.tr span.off{background:var(--bg);color:var(--dim)}
+.meta{font-size:13px;color:var(--dim)}
+.meta strong{color:var(--ink);font-weight:600}
+.lock{font-size:13px;border-radius:8px;padding:6px 8px;background:color-mix(in srgb,var(--c5) 14%,var(--bg))}
+.empty{padding:36px 16px;text-align:center;color:var(--dim);border:1px dashed var(--line);border-radius:12px}
+.note{font-size:12px;color:var(--dim)}
+</style>
+</head>
+<body>
+<header>
+  <h1 id="t-title">Smeech Unlocker</h1>
+  <p id="t-sub">Enter what you own. Boards that reach 9 non-unique traits at level 9 appear as you go.</p>
+  <div class="lang"><button class="btn" id="lang-en" aria-pressed="true">EN</button><button class="btn" id="lang-pt" aria-pressed="false">PT</button></div>
+</header>
+<main>
+  <section class="side">
+    <div class="box">
+      <h2><span id="t-own">Your units</span><small id="own-count"></small></h2>
+      <div class="row" id="owned"></div>
+      <div class="row" style="margin-top:8px"><button class="btn" id="clear">Clear</button><button class="btn" id="target-mode" aria-pressed="false">Pick target comp</button></div>
+      <p class="note" id="t-mode-note">Click a champion to add or remove it.</p>
+      <input type="search" id="q" placeholder="Search champion or trait" aria-label="Search champion or trait">
+      <div id="picker"></div>
+    </div>
+    <div class="box">
+      <h2 id="t-emb">Emblems</h2>
+      <div class="row"><select id="emb-sel" aria-label="Emblem"></select></div>
+      <div class="row" id="emb" style="margin-top:6px"></div>
+    </div>
+    <div class="box">
+      <h2 id="t-collab">Collab this game</h2>
+      <select id="collab" aria-label="Collab variation"></select>
+    </div>
+    <div class="box">
+      <h2 id="t-sort">Sort</h2>
+      <div class="seg" id="sort"></div>
+      <label class="row" style="margin-top:8px"><span id="t-slots">Board slots</span><select id="slots" style="width:auto"><option>9</option><option>10</option></select></label>
+    </div>
+  </section>
+  <section>
+    <p class="status" id="status"></p>
+    <p class="sub" id="status-sub"></p>
+    <div class="cards" id="cards"></div>
+    <p class="note" id="t-foot" style="margin-top:16px"></p>
+  </section>
+</main>
+<script>/*APP*/</script>
+</body>
+</html>
