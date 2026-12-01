@@ -4,5 +4,5 @@
     "strict": true, "resolveJsonModule": true, "noEmit": true, "skipLibCheck": true,
     "lib": ["ES2022", "DOM"]
   },
-  "include": ["src", "scripts", "tests", "demo"]
+  "include": ["src"]
 }
