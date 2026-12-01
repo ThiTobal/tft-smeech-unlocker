@@ -1,0 +1,421 @@
+{
+ "source": "metatft.com/collab?set=TFTSet19 (PBE 19.1 Nov-25), read 2026-11-30",
+ "variations": [
+  {
+   "id": 1,
+   "units": [
+    "Katarina",
+    "Lux",
+    "Renekton",
+    "Evelynn",
+    "K'Sante",
+    "Rell"
+   ]
+  },
+  {
+   "id": 2,
+   "units": [
+    "Gnar",
+    "Gragas",
+    "Renekton",
+    "K'Sante",
+    "Mel"
+   ]
+  },
+  {
+   "id": 3,
+   "units": [
+    "Lillia",
+    "Yunara",
+    "Ezreal",
+    "Galio",
+    "Garen"
+   ]
+  },
+  {
+   "id": 4,
+   "units": [
+    "Yunara",
+    "Zoe",
+    "Illaoi",
+    "K'Sante",
+    "Jhin"
+   ]
+  },
+  {
+   "id": 5,
+   "units": [
+    "Gnar",
+    "Camille",
+    "Nasus",
+    "Shyvana",
+    "Yuumi"
+   ]
+  },
+  {
+   "id": 6,
+   "units": [
+    "Elise",
+    "Karthus",
+    "Qiyana",
+    "K'Sante",
+    "Ahri"
+   ]
+  },
+  {
+   "id": 7,
+   "units": [
+    "Kayn",
+    "Yunara",
+    "Nasus",
+    "Evelynn",
+    "Senna",
+    "Nunu & Willump"
+   ]
+  },
+  {
+   "id": 8,
+   "units": [
+    "Kennen",
+    "Sett",
+    "Karthus",
+    "Bard",
+    "Evelynn",
+    "Twisted Fate"
+   ]
+  },
+  {
+   "id": 9,
+   "units": [
+    "Kennen",
+    "Zoe",
+    "Lux",
+    "Evelynn",
+    "Galio",
+    "Dr. Mundo"
+   ]
+  },
+  {
+   "id": 10,
+   "units": [
+    "Lillia",
+    "Illaoi",
+    "Renata Glasc",
+    "Briar",
+    "Mel"
+   ]
+  },
+  {
+   "id": 11,
+   "units": [
+    "Taric",
+    "Varus",
+    "Qiyana",
+    "Briar",
+    "Vayne",
+    "Miss Fortune"
+   ]
+  },
+  {
+   "id": 12,
+   "units": [
+    "Katarina",
+    "Taric",
+    "Karthus",
+    "Galio",
+    "Xayah"
+   ]
+  },
+  {
+   "id": 13,
+   "units": [
+    "Sett",
+    "Yunara",
+    "Qiyana",
+    "Braum",
+    "Xayah"
+   ]
+  },
+  {
+   "id": 14,
+   "units": [
+    "Lillia",
+    "Sett",
+    "Renata Glasc",
+    "Draven",
+    "Jinx",
+    "Vi"
+   ]
+  },
+  {
+   "id": 15,
+   "units": [
+    "Elise",
+    "Gnar",
+    "Ezreal",
+    "Gragas",
+    "Qiyana",
+    "Jinx"
+   ]
+  },
+  {
+   "id": 16,
+   "units": [
+    "Kayn",
+    "Renata Glasc",
+    "Renekton",
+    "Braum",
+    "Evelynn",
+    "Dr. Mundo"
+   ]
+  },
+  {
+   "id": 17,
+   "units": [
+    "Katarina",
+    "Lillia",
+    "Karthus",
+    "Syndra",
+    "Jinx",
+    "Nunu & Willump"
+   ]
+  },
+  {
+   "id": 18,
+   "units": [
+    "Sett",
+    "Varus",
+    "Nasus",
+    "Malzahar",
+    "Aurora"
+   ]
+  },
+  {
+   "id": 19,
+   "units": [
+    "Kayn",
+    "Varus",
+    "Illaoi",
+    "Karthus",
+    "Tibbers",
+    "Graves"
+   ]
+  },
+  {
+   "id": 20,
+   "units": [
+    "Lillia",
+    "Ezreal",
+    "Renekton",
+    "Malzahar",
+    "Jinx",
+    "Zeri"
+   ]
+  },
+  {
+   "id": 21,
+   "units": [
+    "Varus",
+    "Lux",
+    "Renekton",
+    "Braum",
+    "Garen"
+   ]
+  },
+  {
+   "id": 22,
+   "units": [
+    "Gnar",
+    "Taric",
+    "Illaoi",
+    "Malzahar",
+    "Ahri"
+   ]
+  },
+  {
+   "id": 23,
+   "units": [
+    "Sett",
+    "Gragas",
+    "Karthus",
+    "Briar",
+    "Yuumi"
+   ]
+  },
+  {
+   "id": 24,
+   "units": [
+    "Lillia",
+    "Lux",
+    "Qiyana",
+    "Bard",
+    "Yorick"
+   ]
+  },
+  {
+   "id": 25,
+   "units": [
+    "Katarina",
+    "Varus",
+    "Illaoi",
+    "Senna",
+    "Tibbers",
+    "Twisted Fate"
+   ]
+  },
+  {
+   "id": 26,
+   "units": [
+    "Katarina",
+    "Zoe",
+    "Gragas",
+    "Malzahar",
+    "Garen"
+   ]
+  },
+  {
+   "id": 27,
+   "units": [
+    "Kayn",
+    "Taric",
+    "Renata Glasc",
+    "Bard",
+    "Shyvana"
+   ]
+  },
+  {
+   "id": 28,
+   "units": [
+    "Zoe",
+    "Camille",
+    "Illaoi",
+    "Bard",
+    "Xayah"
+   ]
+  },
+  {
+   "id": 29,
+   "units": [
+    "Gnar",
+    "Kennen",
+    "Gragas",
+    "Amumu",
+    "Aurora"
+   ]
+  },
+  {
+   "id": 30,
+   "units": [
+    "Gnar",
+    "Yunara",
+    "Gragas",
+    "Qiyana",
+    "Syndra",
+    "Vladimir"
+   ]
+  },
+  {
+   "id": 31,
+   "units": [
+    "Taric",
+    "Camille",
+    "Ezreal",
+    "Senna",
+    "Tibbers",
+    "Dr. Mundo"
+   ]
+  },
+  {
+   "id": 32,
+   "units": [
+    "Sett",
+    "Zoe",
+    "Renata Glasc",
+    "Senna",
+    "Tibbers",
+    "Rell"
+   ]
+  },
+  {
+   "id": 33,
+   "units": [
+    "Varus",
+    "Zoe",
+    "Nasus",
+    "Bard",
+    "Draven"
+   ]
+  },
+  {
+   "id": 34,
+   "units": [
+    "Katarina",
+    "Yunara",
+    "Renekton",
+    "Draven",
+    "Ahri"
+   ]
+  },
+  {
+   "id": 35,
+   "units": [
+    "Lillia",
+    "Camille",
+    "Karthus",
+    "Braum",
+    "Aurora"
+   ]
+  },
+  {
+   "id": 36,
+   "units": [
+    "Elise",
+    "Kayn",
+    "Karthus",
+    "Malzahar",
+    "Jhin"
+   ]
+  },
+  {
+   "id": 37,
+   "units": [
+    "Kennen",
+    "Karthus",
+    "Renekton",
+    "Draven",
+    "Yone"
+   ]
+  },
+  {
+   "id": 38,
+   "units": [
+    "Elise",
+    "Gragas",
+    "Renata Glasc",
+    "Draven",
+    "Graves"
+   ]
+  },
+  {
+   "id": 39,
+   "units": [
+    "Elise",
+    "Zoe",
+    "Nasus",
+    "Braum",
+    "Yone"
+   ]
+  },
+  {
+   "id": 40,
+   "units": [
+    "Gnar",
+    "Kennen",
+    "Ezreal",
+    "Renata Glasc",
+    "Evelynn",
+    "Locke"
+   ]
+  }
+ ]
+}

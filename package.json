@@ -1,0 +1,11 @@
+{
+  "name": "tft-smeech-unlocker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:data": "bun scripts/build-data.ts",
+    "build:demo": "bun scripts/build-demo.ts",
+    "test": "bun test"
+  }
+}

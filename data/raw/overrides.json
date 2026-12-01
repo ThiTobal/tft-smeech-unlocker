@@ -1,0 +1,9 @@
+{
+  "minUnits": { "DA_OceanSong19": 3 },
+  "drop": ["DA_MysticInstrument19"],
+  "nameAliases": { "Akali (TD)": "Akali (True Damage)" },
+  "excluded": ["DA_Smeech19", "DA_Sona19", "DA_BaronNashor19"],
+  "unlockText": {
+    "DA_Smeech19": { "en": "Activate 9 or more non-unique traits at level 9", "pt": "Ative 9 ou mais sinergias não únicas no nível 9" }
+  }
+}

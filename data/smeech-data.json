@@ -1,0 +1,2366 @@
+{
+ "release": "rls-19.1.0.6045507.Set19.Shipping.pbe",
+ "generated": "2026-11-28T00:37:04.046Z",
+ "traits": [
+  {
+   "id": "DA_Akali_TrueDamage19_UniqueTrait",
+   "name": {
+    "en": "Freestyle",
+    "pt": "Freestyle"
+   },
+   "minUnits": 1,
+   "unique": true,
+   "emblem": false
+  },
+  {
+   "id": "DA_Alistar19_UniqueTrait",
+   "name": {
+    "en": "Country",
+    "pt": "Country"
+   },
+   "minUnits": 1,
+   "unique": true,
+   "emblem": false
+  },
+  {
+   "id": "DA_Amumu19_UniqueTrait",
+   "name": {
+    "en": "Emo",
+    "pt": "Emo"
+   },
+   "minUnits": 1,
+   "unique": true,
+   "emblem": false
+  },
+  {
+   "id": "DA_Arcanist19",
+   "name": {
+    "en": "Arcanist",
+    "pt": "Arcanista"
+   },
+   "minUnits": 2,
+   "unique": false,
+   "emblem": true
+  },
+  {
+   "id": "DA_BaronNashor19_UniqueTrait",
+   "name": {
+    "en": "One Monster Band",
+    "pt": "Banda de um Monstro Só"
+   },
+   "minUnits": 1,
+   "unique": true,
+   "emblem": false
+  },
+  {
+   "id": "DA_Bodyguard19",
+   "name": {
+    "en": "Bodyguard",
+    "pt": "Guarda-costas"
+   },
+   "minUnits": 2,
+   "unique": false,
+   "emblem": true
+  },
+  {
+   "id": "DA_Choreographer19",
+   "name": {
+    "en": "Choreographer",
+    "pt": "Coreógrafo"
+   },
+   "minUnits": 2,
+   "unique": false,
+   "emblem": true
+  },
+  {
+   "id": "DA_Collab19",
+   "name": {
+    "en": "Collab",
+    "pt": "Collab"
+   },
+   "minUnits": 3,
+   "unique": false,
+   "emblem": false
+  },
+  {
+   "id": "DA_DemonVision19",
+   "name": {
+    "en": "Rock",
+    "pt": "Rock"
+   },
+   "minUnits": 3,
+   "unique": false,
+   "emblem": true
+  },
+  {
+   "id": "DA_DrMundo19_UniqueTrait",
+   "name": {
+    "en": "Record Mogul",
+    "pt": "Magnata das Gravações"
+   },
+   "minUnits": 1,
+   "unique": true,
+   "emblem": false
+  },
+  {
+   "id": "DA_EDM19",
+   "name": {
+    "en": "EDM",
+    "pt": "EDM"
+   },
+   "minUnits": 2,
+   "unique": false,
+   "emblem": false
+  },
+  {
+   "id": "DA_Encore19",
+   "name": {
+    "en": "Encore",
+    "pt": "Bis"
+   },
+   "minUnits": 2,
+   "unique": false,
+   "emblem": false
+  },
+  {
+   "id": "DA_Frontman19",
+   "name": {
+    "en": "Frontman",
+    "pt": "Líder de Banda"
+   },
+   "minUnits": 2,
+   "unique": false,
+   "emblem": true
+  },
+  {
+   "id": "DA_Garen19_UniqueTrait",
+   "name": {
+    "en": "Synthwave",
+    "pt": "Synthwave"
+   },
+   "minUnits": 1,
+   "unique": true,
+   "emblem": false
+  },
+  {
+   "id": "DA_GlitterBomb19",
+   "name": {
+    "en": "Hyperpop",
+    "pt": "Hyperpop"
+   },
+   "minUnits": 2,
+   "unique": false,
+   "emblem": true
+  },
+  {
+   "id": "DA_Gwen19_UniqueTrait",
+   "name": {
+    "en": "Melodic Heart",
+    "pt": "Coração Melódico"
+   },
+   "minUnits": 1,
+   "unique": true,
+   "emblem": false
+  },
+  {
+   "id": "DA_Heartsteel19",
+   "name": {
+    "en": "Heartsteel",
+    "pt": "Heartsteel"
+   },
+   "minUnits": 1,
+   "unique": false,
+   "emblem": true
+  },
+  {
+   "id": "DA_Heavenscale19",
+   "name": {
+    "en": "Gu Feng",
+    "pt": "Gu Feng"
+   },
+   "minUnits": 2,
+   "unique": false,
+   "emblem": false
+  },
+  {
+   "id": "DA_Hitmaker19",
+   "name": {
+    "en": "Hitmaker",
+    "pt": "Hitmaker"
+   },
+   "minUnits": 2,
+   "unique": false,
+   "emblem": true
+  },
+  {
+   "id": "DA_Illbeats19",
+   "name": {
+    "en": "Illbeats",
+    "pt": "Illbeats"
+   },
+   "minUnits": 2,
+   "unique": false,
+   "emblem": true
+  },
+  {
+   "id": "DA_IonicSpark19",
+   "name": {
+    "en": "Ionic Spark",
+    "pt": "Ionic Spark"
+   },
+   "minUnits": 3,
+   "unique": false,
+   "emblem": true
+  },
+  {
+   "id": "DA_Janna19_UniqueTrait",
+   "name": {
+    "en": "Windblessed",
+    "pt": "Abençoada pelo Vento"
+   },
+   "minUnits": 1,
+   "unique": true,
+   "emblem": false
+  },
+  {
+   "id": "DA_Jazz19",
+   "name": {
+    "en": "Jazz",
+    "pt": "Jazz"
+   },
+   "minUnits": 2,
+   "unique": false,
+   "emblem": true
+  },
+  {
+   "id": "DA_Juggernaut19",
+   "name": {
+    "en": "Juggernaut",
+    "pt": "Colosso"
+   },
+   "minUnits": 2,
+   "unique": false,
+   "emblem": true
+  },
+  {
+   "id": "DA_KDA19",
+   "name": {
+    "en": "K/DA",
+    "pt": "K/DA"
+   },
+   "minUnits": 3,
+   "unique": false,
+   "emblem": true
+  },
+  {
+   "id": "DA_Malzahar19_UniqueTrait",
+   "name": {
+    "en": "Composer",
+    "pt": "Compositor"
+   },
+   "minUnits": 1,
+   "unique": true,
+   "emblem": false
+  },
+  {
+   "id": "DA_Manager19",
+   "name": {
+    "en": "Manager",
+    "pt": "Empresário"
+   },
+   "minUnits": 2,
+   "unique": false,
+   "emblem": true
+  },
+  {
+   "id": "DA_MissFortune19_UniqueTrait",
+   "name": {
+    "en": "8-Bit",
+    "pt": "8-bit"
+   },
+   "minUnits": 1,
+   "unique": true,
+   "emblem": false
+  },
+  {
+   "id": "DA_Mosher19",
+   "name": {
+    "en": "Slayer",
+    "pt": "Dizimador"
+   },
+   "minUnits": 2,
+   "unique": false,
+   "emblem": true
+  },
+  {
+   "id": "DA_Nidalee19_UniqueTrait",
+   "name": {
+    "en": "Mariachi",
+    "pt": "Mariachi"
+   },
+   "minUnits": 1,
+   "unique": true,
+   "emblem": false
+  },
+  {
+   "id": "DA_Nunu19_UniqueTrait",
+   "name": {
+    "en": "Disco",
+    "pt": "Discoteca"
+   },
+   "minUnits": 1,
+   "unique": true,
+   "emblem": false
+  },
+  {
+   "id": "DA_OceanSong19",
+   "name": {
+    "en": "Beach Pop",
+    "pt": "Pop Praiano"
+   },
+   "minUnits": 3,
+   "unique": false,
+   "emblem": true
+  },
+  {
+   "id": "DA_Pentakill19",
+   "name": {
+    "en": "Pentakill",
+    "pt": "Pentakill"
+   },
+   "minUnits": 3,
+   "unique": false,
+   "emblem": true
+  },
+  {
+   "id": "DA_Prodigy19",
+   "name": {
+    "en": "Prodigy",
+    "pt": "Prodígio"
+   },
+   "minUnits": 2,
+   "unique": false,
+   "emblem": false
+  },
+  {
+   "id": "DA_Rakan19_UniqueTrait",
+   "name": {
+    "en": "Boy Band",
+    "pt": "Boy Band"
+   },
+   "minUnits": 1,
+   "unique": true,
+   "emblem": false
+  },
+  {
+   "id": "DA_Rell19_UniqueTrait",
+   "name": {
+    "en": "Beat Master",
+    "pt": "Mestra das Batidas"
+   },
+   "minUnits": 1,
+   "unique": true,
+   "emblem": false
+  },
+  {
+   "id": "DA_Renegade19",
+   "name": {
+    "en": "Renegade",
+    "pt": "Renegado"
+   },
+   "minUnits": 2,
+   "unique": false,
+   "emblem": true
+  },
+  {
+   "id": "DA_RnB19",
+   "name": {
+    "en": "R&B",
+    "pt": "R&B"
+   },
+   "minUnits": 1,
+   "unique": false,
+   "emblem": false
+  },
+  {
+   "id": "DA_Seraphine19_IndieTrait",
+   "name": {
+    "en": "Indie",
+    "pt": "Indie"
+   },
+   "minUnits": 1,
+   "unique": true,
+   "emblem": false
+  },
+  {
+   "id": "DA_Seraphine19_RisingStarTrait",
+   "name": {
+    "en": "Rising Star",
+    "pt": "Estrela em Ascensão"
+   },
+   "minUnits": 1,
+   "unique": true,
+   "emblem": false
+  },
+  {
+   "id": "DA_Seraphine19_SuperstarTrait",
+   "name": {
+    "en": "Superstar",
+    "pt": "Superestrela"
+   },
+   "minUnits": 1,
+   "unique": true,
+   "emblem": false
+  },
+  {
+   "id": "DA_Sona19_UniqueTrait",
+   "name": {
+    "en": "Producer",
+    "pt": "Produtora"
+   },
+   "minUnits": 1,
+   "unique": true,
+   "emblem": false
+  },
+  {
+   "id": "DA_Swiftstriker19",
+   "name": {
+    "en": "Swiftstriker",
+    "pt": "Percussionista Veloz"
+   },
+   "minUnits": 2,
+   "unique": false,
+   "emblem": true
+  },
+  {
+   "id": "DA_Teemo19_UniqueTrait",
+   "name": {
+    "en": "Hype Man",
+    "pt": "Hypador"
+   },
+   "minUnits": 1,
+   "unique": true,
+   "emblem": false
+  },
+  {
+   "id": "DA_Trickshot19",
+   "name": {
+    "en": "Trickshot",
+    "pt": "Disparador Elusivo"
+   },
+   "minUnits": 2,
+   "unique": false,
+   "emblem": false
+  },
+  {
+   "id": "DA_TrueDamage19",
+   "name": {
+    "en": "True Damage",
+    "pt": "True Damage"
+   },
+   "minUnits": 3,
+   "unique": false,
+   "emblem": true
+  },
+  {
+   "id": "DA_TwistedFate19_UniqueTrait",
+   "name": {
+    "en": "Tango",
+    "pt": "Dançarino de Tango"
+   },
+   "minUnits": 1,
+   "unique": true,
+   "emblem": false
+  },
+  {
+   "id": "DA_Virtuosos19",
+   "name": {
+    "en": "Classical",
+    "pt": "Música Clássica"
+   },
+   "minUnits": 2,
+   "unique": false,
+   "emblem": true
+  },
+  {
+   "id": "DA_Zeri19_UniqueTrait",
+   "name": {
+    "en": "Goth",
+    "pt": "Gótica"
+   },
+   "minUnits": 1,
+   "unique": true,
+   "emblem": false
+  }
+ ],
+ "champions": [
+  {
+   "id": "DA_19_Ahri",
+   "name": {
+    "en": "Ahri",
+    "pt": "Ahri"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_KDA19",
+    "DA_Choreographer19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Akali_TrueDamage19",
+   "name": {
+    "en": "Akali (True Damage)",
+    "pt": "Akali (True Damage)"
+   },
+   "cost": 5,
+   "traits": [
+    "DA_TrueDamage19",
+    "DA_Akali_TrueDamage19_UniqueTrait"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Earn 320 True Damage Bling without K/DA Akali unlocked",
+    "pt": "Ganhe 320 de Bling True Damage sem ter desbloqueado a Akali K/DA"
+   },
+   "exclusiveWith": "DA_AkaliKDA19"
+  },
+  {
+   "id": "DA_AkaliKDA19",
+   "name": {
+    "en": "Akali (K/DA)",
+    "pt": "Akali (K/DA)"
+   },
+   "cost": 5,
+   "traits": [
+    "DA_KDA19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Have 12 unique star levels of K/DA without True Damage Akali unlocked",
+    "pt": "Tenha 12 níveis de estrela únicos de K/DA sem ter desbloqueado a Akali True Damage"
+   },
+   "exclusiveWith": "DA_Akali_TrueDamage19"
+  },
+  {
+   "id": "DA_Alistar19",
+   "name": {
+    "en": "Alistar",
+    "pt": "Alistar"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_Alistar19_UniqueTrait"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Equip a Chain Vest to a Caster or Marksman",
+    "pt": "Equipe uma Cota de Malha (Armadura) em um Conjurador ou Atirador"
+   }
+  },
+  {
+   "id": "DA_Alune19",
+   "name": {
+    "en": "Alune",
+    "pt": "Alune"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_Heartsteel19",
+    "DA_Manager19",
+    "DA_Prodigy19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Have 4 unique Heartsteel or Prodigy champions",
+    "pt": "Tenha 4 campeões únicos Heartsteel ou Prodigy"
+   }
+  },
+  {
+   "id": "DA_Amumu19",
+   "name": {
+    "en": "Amumu",
+    "pt": "Amumu"
+   },
+   "cost": 3,
+   "traits": [
+    "DA_Amumu19_UniqueTrait"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Annie19",
+   "name": {
+    "en": "Annie",
+    "pt": "Annie"
+   },
+   "cost": 2,
+   "traits": [
+    "DA_IonicSpark19",
+    "DA_Arcanist19",
+    "DA_Juggernaut19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Aphelios19",
+   "name": {
+    "en": "Aphelios",
+    "pt": "Aphelios"
+   },
+   "cost": 5,
+   "traits": [
+    "DA_Heartsteel19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Have a 2-star Alune or Yone",
+    "pt": "Tenha uma Alune ou um Yone de 2 estrelas"
+   }
+  },
+  {
+   "id": "DA_Ashe19",
+   "name": {
+    "en": "Ashe",
+    "pt": "Ashe"
+   },
+   "cost": 2,
+   "traits": [
+    "DA_OceanSong19",
+    "DA_Swiftstriker19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Have a Beach Pop champion holding 2 items",
+    "pt": "Tenha um campeão Pop Praiana com 2 itens"
+   }
+  },
+  {
+   "id": "DA_Aurora19",
+   "name": {
+    "en": "Aurora",
+    "pt": "Aurora"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_IonicSpark19",
+    "DA_Renegade19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Bard19",
+   "name": {
+    "en": "Bard",
+    "pt": "Bardo"
+   },
+   "cost": 3,
+   "traits": [
+    "DA_Jazz19",
+    "DA_Swiftstriker19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_BaronNashor19",
+   "name": {
+    "en": "Baron Nashor",
+    "pt": "Barão Na'Shor"
+   },
+   "cost": 7,
+   "traits": [
+    "DA_BaronNashor19_UniqueTrait"
+   ],
+   "locked": true,
+   "excluded": true,
+   "unlock": {
+    "en": "Collect all 5 members of Baron's ensemble and deal 60000 damage with your strongest Malzahar",
+    "pt": "Reúna os 5 membros da banda do Baron e cause 60000 de dano com seu Malzahar mais forte"
+   }
+  },
+  {
+   "id": "DA_Braum19",
+   "name": {
+    "en": "Braum",
+    "pt": "Braum"
+   },
+   "cost": 3,
+   "traits": [
+    "DA_Illbeats19",
+    "DA_Juggernaut19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Briar19",
+   "name": {
+    "en": "Briar",
+    "pt": "Briar"
+   },
+   "cost": 3,
+   "traits": [
+    "DA_IonicSpark19",
+    "DA_Mosher19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Camille19",
+   "name": {
+    "en": "Camille",
+    "pt": "Camille"
+   },
+   "cost": 2,
+   "traits": [
+    "DA_DemonVision19",
+    "DA_Mosher19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Draven19",
+   "name": {
+    "en": "Draven",
+    "pt": "Draven"
+   },
+   "cost": 3,
+   "traits": [
+    "DA_Illbeats19",
+    "DA_Trickshot19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_DrMundo19",
+   "name": {
+    "en": "Dr. Mundo",
+    "pt": "Dr. Mundo"
+   },
+   "cost": 5,
+   "traits": [
+    "DA_DrMundo19_UniqueTrait",
+    "DA_Manager19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Ekko19",
+   "name": {
+    "en": "Ekko",
+    "pt": "Ekko"
+   },
+   "cost": 3,
+   "traits": [
+    "DA_TrueDamage19",
+    "DA_Juggernaut19",
+    "DA_Prodigy19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Elise19",
+   "name": {
+    "en": "Elise",
+    "pt": "Elise"
+   },
+   "cost": 1,
+   "traits": [
+    "DA_IonicSpark19",
+    "DA_Frontman19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Evelynn19",
+   "name": {
+    "en": "Evelynn",
+    "pt": "Evelynn"
+   },
+   "cost": 3,
+   "traits": [
+    "DA_KDA19",
+    "DA_Renegade19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Have 3 unique K/DA or Renegade champions",
+    "pt": "Tenha 3 campeões únicos K/DA ou Renegade"
+   }
+  },
+  {
+   "id": "DA_Ezreal19",
+   "name": {
+    "en": "Ezreal",
+    "pt": "Ezreal"
+   },
+   "cost": 2,
+   "traits": [
+    "DA_Heartsteel19",
+    "DA_Encore19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Galio19",
+   "name": {
+    "en": "Galio",
+    "pt": "Galio"
+   },
+   "cost": 3,
+   "traits": [
+    "DA_Jazz19",
+    "DA_Frontman19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Garen19",
+   "name": {
+    "en": "Garen",
+    "pt": "Garen"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_Garen19_UniqueTrait",
+    "DA_Choreographer19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Gnar19",
+   "name": {
+    "en": "Gnar",
+    "pt": "Gnar"
+   },
+   "cost": 1,
+   "traits": [
+    "DA_Pentakill19",
+    "DA_Trickshot19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Gragas19",
+   "name": {
+    "en": "Gragas",
+    "pt": "Gragas"
+   },
+   "cost": 2,
+   "traits": [
+    "DA_KDA19",
+    "DA_Juggernaut19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Graves19",
+   "name": {
+    "en": "Graves",
+    "pt": "Graves"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_OceanSong19",
+    "DA_Renegade19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Gwen19",
+   "name": {
+    "en": "Gwen",
+    "pt": "Gwen"
+   },
+   "cost": 5,
+   "traits": [
+    "DA_IonicSpark19",
+    "DA_Gwen19_UniqueTrait"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Have Ionic Spark fans cheer 250 times",
+    "pt": "Faça os fãs de Ionic Spark torcerem 250 vezes"
+   }
+  },
+  {
+   "id": "DA_Illaoi19",
+   "name": {
+    "en": "Illaoi",
+    "pt": "Illaoi"
+   },
+   "cost": 2,
+   "traits": [
+    "DA_Illbeats19",
+    "DA_Frontman19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Janna19",
+   "name": {
+    "en": "Janna",
+    "pt": "Janna"
+   },
+   "cost": 5,
+   "traits": [
+    "DA_Janna19_UniqueTrait",
+    "DA_Heavenscale19",
+    "DA_Prodigy19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Earn 20 interest while fielding Xayah",
+    "pt": "Ganhe 20 de juros com a Xayah em campo"
+   }
+  },
+  {
+   "id": "DA_Jax19",
+   "name": {
+    "en": "Jax",
+    "pt": "Jax"
+   },
+   "cost": 2,
+   "traits": [
+    "DA_EDM19",
+    "DA_Bodyguard19",
+    "DA_Swiftstriker19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Jhin19",
+   "name": {
+    "en": "Jhin",
+    "pt": "Jhin"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_Virtuosos19",
+    "DA_Encore19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Jinx19",
+   "name": {
+    "en": "Jinx",
+    "pt": "Jinx"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_IonicSpark19",
+    "DA_Hitmaker19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Have an Ionic Spark or Hitmaker champion holding 3 items",
+    "pt": "Tenha um campeão Ionic Spark ou Hitmaker com 3 itens"
+   }
+  },
+  {
+   "id": "DA_Kaisa19",
+   "name": {
+    "en": "Kai'Sa",
+    "pt": "Kai'Sa"
+   },
+   "cost": 3,
+   "traits": [
+    "DA_KDA19",
+    "DA_Trickshot19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Karthus19",
+   "name": {
+    "en": "Karthus",
+    "pt": "Karthus"
+   },
+   "cost": 2,
+   "traits": [
+    "DA_Pentakill19",
+    "DA_Arcanist19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Katarina19",
+   "name": {
+    "en": "Katarina",
+    "pt": "Katarina"
+   },
+   "cost": 1,
+   "traits": [
+    "DA_Virtuosos19",
+    "DA_Mosher19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Kayle19",
+   "name": {
+    "en": "Kayle",
+    "pt": "Kayle"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_Pentakill19",
+    "DA_Swiftstriker19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Have 4 unique Pentakill or Swiftstriker champions",
+    "pt": "Tenha 4 campeões únicos Pentakill ou Percussionista Veloz"
+   }
+  },
+  {
+   "id": "DA_Kayn19",
+   "name": {
+    "en": "Kayn",
+    "pt": "Kayn"
+   },
+   "cost": 1,
+   "traits": [
+    "DA_Heartsteel19",
+    "DA_Mosher19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Kennen19",
+   "name": {
+    "en": "Kennen",
+    "pt": "Kennen"
+   },
+   "cost": 1,
+   "traits": [
+    "DA_TrueDamage19",
+    "DA_Bodyguard19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Kobuko19",
+   "name": {
+    "en": "Kobuko",
+    "pt": "Kobuko"
+   },
+   "cost": 1,
+   "traits": [
+    "DA_GlitterBomb19",
+    "DA_Frontman19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Have a 2-star Ziggs holding 1 item",
+    "pt": "Tenha um Ziggs de 2 estrelas com 1 item"
+   }
+  },
+  {
+   "id": "DA_KSante19",
+   "name": {
+    "en": "K'Sante",
+    "pt": "K'Sante"
+   },
+   "cost": 3,
+   "traits": [
+    "DA_Heartsteel19",
+    "DA_Bodyguard19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_LeeSin19",
+   "name": {
+    "en": "Lee Sin",
+    "pt": "Lee Sin"
+   },
+   "cost": 5,
+   "traits": [
+    "DA_Heavenscale19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Deal 40 player damage while fielding Xayah",
+    "pt": "Cause 40 de dano a jogadores com a Xayah em campo"
+   }
+  },
+  {
+   "id": "DA_Leona19",
+   "name": {
+    "en": "Leona",
+    "pt": "Leona"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_KDA19",
+    "DA_Bodyguard19",
+    "DA_Manager19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Lillia19",
+   "name": {
+    "en": "Lillia",
+    "pt": "Lillia"
+   },
+   "cost": 1,
+   "traits": [
+    "DA_KDA19",
+    "DA_Bodyguard19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Locke19",
+   "name": {
+    "en": "Locke",
+    "pt": "Locke"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_DemonVision19",
+    "DA_Swiftstriker19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Lucian19",
+   "name": {
+    "en": "Lucian",
+    "pt": "Lucian"
+   },
+   "cost": 2,
+   "traits": [
+    "DA_Jazz19",
+    "DA_Hitmaker19",
+    "DA_Encore19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Lulu19",
+   "name": {
+    "en": "Lulu",
+    "pt": "Lulu"
+   },
+   "cost": 2,
+   "traits": [
+    "DA_GlitterBomb19",
+    "DA_Choreographer19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Have your Hyperpop champions cast 10 times with the trait active",
+    "pt": "Faça seus campeões Hiperpop usarem a habilidade 10 vezes com a sinergia ativa"
+   }
+  },
+  {
+   "id": "DA_Lux19",
+   "name": {
+    "en": "Lux",
+    "pt": "Lux"
+   },
+   "cost": 2,
+   "traits": [
+    "DA_IonicSpark19",
+    "DA_Prodigy19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Malzahar19",
+   "name": {
+    "en": "Malzahar",
+    "pt": "Malzahar"
+   },
+   "cost": 3,
+   "traits": [
+    "DA_Malzahar19_UniqueTrait",
+    "DA_Prodigy19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Mel19",
+   "name": {
+    "en": "Mel",
+    "pt": "Mel"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_RnB19",
+    "DA_Arcanist19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_MissFortune19",
+   "name": {
+    "en": "Miss Fortune",
+    "pt": "Miss Fortune"
+   },
+   "cost": 5,
+   "traits": [
+    "DA_MissFortune19_UniqueTrait",
+    "DA_Hitmaker19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Mordekaiser19",
+   "name": {
+    "en": "Mordekaiser",
+    "pt": "Mordekaiser"
+   },
+   "cost": 5,
+   "traits": [
+    "DA_Pentakill19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Have 9 unique star levels of Pentakill",
+    "pt": "Tenha 9 níveis de estrela únicos de Pentakill"
+   }
+  },
+  {
+   "id": "DA_Nasus19",
+   "name": {
+    "en": "Nasus",
+    "pt": "Nasus"
+   },
+   "cost": 2,
+   "traits": [
+    "DA_Virtuosos19",
+    "DA_Bodyguard19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Neeko19",
+   "name": {
+    "en": "Neeko",
+    "pt": "Neeko"
+   },
+   "cost": 1,
+   "traits": [
+    "DA_KDA19",
+    "DA_Encore19",
+    "DA_Prodigy19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Nidalee19",
+   "name": {
+    "en": "Nidalee",
+    "pt": "Nidalee"
+   },
+   "cost": 5,
+   "traits": [
+    "DA_Nidalee19_UniqueTrait",
+    "DA_Choreographer19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Nunu19",
+   "name": {
+    "en": "Nunu & Willump",
+    "pt": "Nunu e Willump"
+   },
+   "cost": 5,
+   "traits": [
+    "DA_Nunu19_UniqueTrait",
+    "DA_Frontman19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Olaf19",
+   "name": {
+    "en": "Olaf",
+    "pt": "Olaf"
+   },
+   "cost": 1,
+   "traits": [
+    "DA_Pentakill19",
+    "DA_DemonVision19",
+    "DA_Juggernaut19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Pyke19",
+   "name": {
+    "en": "Pyke",
+    "pt": "Pyke"
+   },
+   "cost": 5,
+   "traits": [
+    "DA_DemonVision19",
+    "DA_Renegade19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Have 85 or more gold at the end of combat",
+    "pt": "Termine um combate com 85 ou mais de ouro"
+   }
+  },
+  {
+   "id": "DA_Qiyana19",
+   "name": {
+    "en": "Qiyana",
+    "pt": "Qiyana"
+   },
+   "cost": 2,
+   "traits": [
+    "DA_TrueDamage19",
+    "DA_Renegade19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Rakan19",
+   "name": {
+    "en": "Rakan",
+    "pt": "Rakan"
+   },
+   "cost": 7,
+   "traits": [
+    "DA_Rakan19_UniqueTrait",
+    "DA_Choreographer19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Win 4 combats in a row and lose 3 combats in a row at level 8 or above",
+    "pt": "Vença 4 combates seguidos e perca 3 combates seguidos no nível 8 ou acima"
+   }
+  },
+  {
+   "id": "DA_Rell19",
+   "name": {
+    "en": "Rell",
+    "pt": "Rell"
+   },
+   "cost": 5,
+   "traits": [
+    "DA_RnB19",
+    "DA_Rell19_UniqueTrait"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_RenataGlasc19",
+   "name": {
+    "en": "Renata Glasc",
+    "pt": "Renata Glasc"
+   },
+   "cost": 2,
+   "traits": [
+    "DA_Virtuosos19",
+    "DA_Choreographer19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Renekton19",
+   "name": {
+    "en": "Renekton",
+    "pt": "Renekton"
+   },
+   "cost": 2,
+   "traits": [
+    "DA_OceanSong19",
+    "DA_Frontman19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Samira19",
+   "name": {
+    "en": "Samira",
+    "pt": "Samira"
+   },
+   "cost": 2,
+   "traits": [
+    "DA_Virtuosos19",
+    "DA_Renegade19",
+    "DA_Trickshot19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Have a Classical, Renegade or Trickshot champion holding 2 items",
+    "pt": "Tenha um campeão Música Clássica, Renegade ou Trickshot com 2 itens"
+   }
+  },
+  {
+   "id": "DA_Senna19",
+   "name": {
+    "en": "Senna",
+    "pt": "Senna"
+   },
+   "cost": 3,
+   "traits": [
+    "DA_TrueDamage19",
+    "DA_Hitmaker19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Seraphine19_Indie",
+   "name": {
+    "en": "Seraphine",
+    "pt": "Seraphine"
+   },
+   "cost": 2,
+   "traits": [
+    "DA_Seraphine19_IndieTrait"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Reroll 4 times before the Stage 2 carousel",
+    "pt": "Atualize a loja 4 vezes antes do carrossel do Estágio 2"
+   }
+  },
+  {
+   "id": "DA_Sett19",
+   "name": {
+    "en": "Sett",
+    "pt": "Sett"
+   },
+   "cost": 1,
+   "traits": [
+    "DA_Heartsteel19",
+    "DA_Frontman19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Shyvana19",
+   "name": {
+    "en": "Shyvana",
+    "pt": "Shyvana"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_IonicSpark19",
+    "DA_Frontman19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Smeech19",
+   "name": {
+    "en": "Smeech",
+    "pt": "Smeech"
+   },
+   "cost": 7,
+   "traits": [
+    "DA_Jazz19",
+    "DA_Mosher19"
+   ],
+   "locked": true,
+   "excluded": true,
+   "unlock": {
+    "en": "Activate 9 or more non-unique traits at level 9",
+    "pt": "Ative 9 ou mais sinergias não únicas no nível 9"
+   }
+  },
+  {
+   "id": "DA_Sona19",
+   "name": {
+    "en": "Sona",
+    "pt": "Sona"
+   },
+   "cost": 7,
+   "traits": [
+    "DA_Sona19_UniqueTrait",
+    "DA_Collab19"
+   ],
+   "locked": true,
+   "excluded": true,
+   "unlock": {
+    "en": "Have Collab champions become inspired 15 times",
+    "pt": "Faça campeões Collab ficarem inspirados 15 vezes"
+   }
+  },
+  {
+   "id": "DA_Swain19",
+   "name": {
+    "en": "Swain",
+    "pt": "Swain"
+   },
+   "cost": 3,
+   "traits": [
+    "DA_DemonVision19",
+    "DA_Arcanist19",
+    "DA_Frontman19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Syndra19",
+   "name": {
+    "en": "Syndra",
+    "pt": "Syndra"
+   },
+   "cost": 3,
+   "traits": [
+    "DA_OceanSong19",
+    "DA_Choreographer19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Taliyah19",
+   "name": {
+    "en": "Taliyah",
+    "pt": "Taliyah"
+   },
+   "cost": 5,
+   "traits": [
+    "DA_OceanSong19",
+    "DA_Encore19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Have a champion of each cost start in a Beach Pop hex",
+    "pt": "Comece um combate com um campeão de cada custo em um hexágono de Pop Praiana"
+   }
+  },
+  {
+   "id": "DA_Taric19",
+   "name": {
+    "en": "Taric",
+    "pt": "Taric"
+   },
+   "cost": 1,
+   "traits": [
+    "DA_OceanSong19",
+    "DA_Juggernaut19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Teemo19",
+   "name": {
+    "en": "Teemo",
+    "pt": "Teemo"
+   },
+   "cost": 5,
+   "traits": [
+    "DA_GlitterBomb19",
+    "DA_Teemo19_UniqueTrait"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Collect 900 Hyperpop Hype",
+    "pt": "Acumule 900 de Hype de Hiperpop"
+   }
+  },
+  {
+   "id": "DA_Thresh19",
+   "name": {
+    "en": "Thresh",
+    "pt": "Thresh"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_Virtuosos19",
+    "DA_Frontman19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Have enemies spend 300 seconds Captivated by Classical",
+    "pt": "Mantenha inimigos Cativados por Música Clássica por 300 segundos"
+   }
+  },
+  {
+   "id": "DA_Tibbers19",
+   "name": {
+    "en": "Tibbers",
+    "pt": "Tibbers"
+   },
+   "cost": 3,
+   "traits": [
+    "DA_IonicSpark19",
+    "DA_Bodyguard19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Have a 2-star Annie holding 1 item",
+    "pt": "Tenha uma Annie de 2 estrelas com 1 item"
+   }
+  },
+  {
+   "id": "DA_Tristana19",
+   "name": {
+    "en": "Tristana",
+    "pt": "Tristana"
+   },
+   "cost": 2,
+   "traits": [
+    "DA_GlitterBomb19",
+    "DA_Hitmaker19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Get 5 kills with Hyperpop active",
+    "pt": "Consiga 5 abates com Hiperpop ativo"
+   }
+  },
+  {
+   "id": "DA_TwistedFate19",
+   "name": {
+    "en": "Twisted Fate",
+    "pt": "Twisted Fate"
+   },
+   "cost": 5,
+   "traits": [
+    "DA_TwistedFate19_UniqueTrait",
+    "DA_Trickshot19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Varus19",
+   "name": {
+    "en": "Varus",
+    "pt": "Varus"
+   },
+   "cost": 1,
+   "traits": [
+    "DA_DemonVision19",
+    "DA_Encore19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Vayne19",
+   "name": {
+    "en": "Vayne",
+    "pt": "Vayne"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_DemonVision19",
+    "DA_Trickshot19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Have 5 unique star levels of Rock or Trickshot champions",
+    "pt": "Tenha 5 níveis de estrela únicos em campeões Rock ou Trickshot"
+   }
+  },
+  {
+   "id": "DA_Vi19",
+   "name": {
+    "en": "Vi",
+    "pt": "Vi"
+   },
+   "cost": 5,
+   "traits": [
+    "DA_EDM19",
+    "DA_Juggernaut19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Viego19",
+   "name": {
+    "en": "Viego",
+    "pt": "Viego"
+   },
+   "cost": 3,
+   "traits": [
+    "DA_Pentakill19",
+    "DA_Choreographer19",
+    "DA_Mosher19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Vladimir19",
+   "name": {
+    "en": "Vladimir",
+    "pt": "Vladimir"
+   },
+   "cost": 5,
+   "traits": [
+    "DA_Virtuosos19",
+    "DA_Arcanist19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Have only 1 champion in the front two rows",
+    "pt": "Tenha só 1 campeão nas duas fileiras da frente"
+   }
+  },
+  {
+   "id": "DA_Wukong19",
+   "name": {
+    "en": "Wukong",
+    "pt": "Wukong"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_Heavenscale19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Have allies deal 25000 damage while fielding Xayah",
+    "pt": "Faça seus aliados causarem 25000 de dano com a Xayah em campo"
+   }
+  },
+  {
+   "id": "DA_Xayah19",
+   "name": {
+    "en": "Xayah",
+    "pt": "Xayah"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_Heavenscale19",
+    "DA_Hitmaker19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Yasuo19",
+   "name": {
+    "en": "Yasuo",
+    "pt": "Yasuo"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_TrueDamage19",
+    "DA_Mosher19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Have 7 unique star levels of True Damage or Slayer champions",
+    "pt": "Tenha 7 níveis de estrela únicos em campeões True Damage ou Dizimador"
+   }
+  },
+  {
+   "id": "DA_Yone19",
+   "name": {
+    "en": "Yone",
+    "pt": "Yone"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_Heartsteel19",
+    "DA_Mosher19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Yorick19",
+   "name": {
+    "en": "Yorick",
+    "pt": "Yorick"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_Pentakill19",
+    "DA_Juggernaut19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Yunara19",
+   "name": {
+    "en": "Yunara",
+    "pt": "Yunara"
+   },
+   "cost": 1,
+   "traits": [
+    "DA_IonicSpark19",
+    "DA_Swiftstriker19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Yuumi19",
+   "name": {
+    "en": "Yuumi",
+    "pt": "Yuumi"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_Illbeats19",
+    "DA_Encore19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Zac19",
+   "name": {
+    "en": "Zac",
+    "pt": "Zac"
+   },
+   "cost": 4,
+   "traits": [
+    "DA_OceanSong19",
+    "DA_Juggernaut19"
+   ],
+   "locked": true,
+   "excluded": false,
+   "unlock": {
+    "en": "Have 5 unique Beach Pop or Juggernaut champions",
+    "pt": "Tenha 5 campeões únicos Pop Praiana ou Colosso"
+   }
+  },
+  {
+   "id": "DA_Zeri19",
+   "name": {
+    "en": "Zeri",
+    "pt": "Zeri"
+   },
+   "cost": 5,
+   "traits": [
+    "DA_Zeri19_UniqueTrait",
+    "DA_Swiftstriker19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Ziggs19",
+   "name": {
+    "en": "Ziggs",
+    "pt": "Ziggs"
+   },
+   "cost": 1,
+   "traits": [
+    "DA_GlitterBomb19",
+    "DA_Arcanist19",
+    "DA_Swiftstriker19"
+   ],
+   "locked": false,
+   "excluded": false
+  },
+  {
+   "id": "DA_Zoe19",
+   "name": {
+    "en": "Zoe",
+    "pt": "Zoe"
+   },
+   "cost": 1,
+   "traits": [
+    "DA_OceanSong19",
+    "DA_Arcanist19"
+   ],
+   "locked": false,
+   "excluded": false
+  }
+ ],
+ "collab": [
+  {
+   "id": 1,
+   "units": [
+    "DA_Katarina19",
+    "DA_Lux19",
+    "DA_Renekton19",
+    "DA_Evelynn19",
+    "DA_KSante19",
+    "DA_Rell19"
+   ]
+  },
+  {
+   "id": 2,
+   "units": [
+    "DA_Gnar19",
+    "DA_Gragas19",
+    "DA_Renekton19",
+    "DA_KSante19",
+    "DA_Mel19"
+   ]
+  },
+  {
+   "id": 3,
+   "units": [
+    "DA_Lillia19",
+    "DA_Yunara19",
+    "DA_Ezreal19",
+    "DA_Galio19",
+    "DA_Garen19"
+   ]
+  },
+  {
+   "id": 4,
+   "units": [
+    "DA_Yunara19",
+    "DA_Zoe19",
+    "DA_Illaoi19",
+    "DA_KSante19",
+    "DA_Jhin19"
+   ]
+  },
+  {
+   "id": 5,
+   "units": [
+    "DA_Gnar19",
+    "DA_Camille19",
+    "DA_Nasus19",
+    "DA_Shyvana19",
+    "DA_Yuumi19"
+   ]
+  },
+  {
+   "id": 6,
+   "units": [
+    "DA_Elise19",
+    "DA_Karthus19",
+    "DA_Qiyana19",
+    "DA_KSante19",
+    "DA_19_Ahri"
+   ]
+  },
+  {
+   "id": 7,
+   "units": [
+    "DA_Kayn19",
+    "DA_Yunara19",
+    "DA_Nasus19",
+    "DA_Evelynn19",
+    "DA_Senna19",
+    "DA_Nunu19"
+   ]
+  },
+  {
+   "id": 8,
+   "units": [
+    "DA_Kennen19",
+    "DA_Sett19",
+    "DA_Karthus19",
+    "DA_Bard19",
+    "DA_Evelynn19",
+    "DA_TwistedFate19"
+   ]
+  },
+  {
+   "id": 9,
+   "units": [
+    "DA_Kennen19",
+    "DA_Zoe19",
+    "DA_Lux19",
+    "DA_Evelynn19",
+    "DA_Galio19",
+    "DA_DrMundo19"
+   ]
+  },
+  {
+   "id": 10,
+   "units": [
+    "DA_Lillia19",
+    "DA_Illaoi19",
+    "DA_RenataGlasc19",
+    "DA_Briar19",
+    "DA_Mel19"
+   ]
+  },
+  {
+   "id": 11,
+   "units": [
+    "DA_Taric19",
+    "DA_Varus19",
+    "DA_Qiyana19",
+    "DA_Briar19",
+    "DA_Vayne19",
+    "DA_MissFortune19"
+   ]
+  },
+  {
+   "id": 12,
+   "units": [
+    "DA_Katarina19",
+    "DA_Taric19",
+    "DA_Karthus19",
+    "DA_Galio19",
+    "DA_Xayah19"
+   ]
+  },
+  {
+   "id": 13,
+   "units": [
+    "DA_Sett19",
+    "DA_Yunara19",
+    "DA_Qiyana19",
+    "DA_Braum19",
+    "DA_Xayah19"
+   ]
+  },
+  {
+   "id": 14,
+   "units": [
+    "DA_Lillia19",
+    "DA_Sett19",
+    "DA_RenataGlasc19",
+    "DA_Draven19",
+    "DA_Jinx19",
+    "DA_Vi19"
+   ]
+  },
+  {
+   "id": 15,
+   "units": [
+    "DA_Elise19",
+    "DA_Gnar19",
+    "DA_Ezreal19",
+    "DA_Gragas19",
+    "DA_Qiyana19",
+    "DA_Jinx19"
+   ]
+  },
+  {
+   "id": 16,
+   "units": [
+    "DA_Kayn19",
+    "DA_RenataGlasc19",
+    "DA_Renekton19",
+    "DA_Braum19",
+    "DA_Evelynn19",
+    "DA_DrMundo19"
+   ]
+  },
+  {
+   "id": 17,
+   "units": [
+    "DA_Katarina19",
+    "DA_Lillia19",
+    "DA_Karthus19",
+    "DA_Syndra19",
+    "DA_Jinx19",
+    "DA_Nunu19"
+   ]
+  },
+  {
+   "id": 18,
+   "units": [
+    "DA_Sett19",
+    "DA_Varus19",
+    "DA_Nasus19",
+    "DA_Malzahar19",
+    "DA_Aurora19"
+   ]
+  },
+  {
+   "id": 19,
+   "units": [
+    "DA_Kayn19",
+    "DA_Varus19",
+    "DA_Illaoi19",
+    "DA_Karthus19",
+    "DA_Tibbers19",
+    "DA_Graves19"
+   ]
+  },
+  {
+   "id": 20,
+   "units": [
+    "DA_Lillia19",
+    "DA_Ezreal19",
+    "DA_Renekton19",
+    "DA_Malzahar19",
+    "DA_Jinx19",
+    "DA_Zeri19"
+   ]
+  },
+  {
+   "id": 21,
+   "units": [
+    "DA_Varus19",
+    "DA_Lux19",
+    "DA_Renekton19",
+    "DA_Braum19",
+    "DA_Garen19"
+   ]
+  },
+  {
+   "id": 22,
+   "units": [
+    "DA_Gnar19",
+    "DA_Taric19",
+    "DA_Illaoi19",
+    "DA_Malzahar19",
+    "DA_19_Ahri"
+   ]
+  },
+  {
+   "id": 23,
+   "units": [
+    "DA_Sett19",
+    "DA_Gragas19",
+    "DA_Karthus19",
+    "DA_Briar19",
+    "DA_Yuumi19"
+   ]
+  },
+  {
+   "id": 24,
+   "units": [
+    "DA_Lillia19",
+    "DA_Lux19",
+    "DA_Qiyana19",
+    "DA_Bard19",
+    "DA_Yorick19"
+   ]
+  },
+  {
+   "id": 25,
+   "units": [
+    "DA_Katarina19",
+    "DA_Varus19",
+    "DA_Illaoi19",
+    "DA_Senna19",
+    "DA_Tibbers19",
+    "DA_TwistedFate19"
+   ]
+  },
+  {
+   "id": 26,
+   "units": [
+    "DA_Katarina19",
+    "DA_Zoe19",
+    "DA_Gragas19",
+    "DA_Malzahar19",
+    "DA_Garen19"
+   ]
+  },
+  {
+   "id": 27,
+   "units": [
+    "DA_Kayn19",
+    "DA_Taric19",
+    "DA_RenataGlasc19",
+    "DA_Bard19",
+    "DA_Shyvana19"
+   ]
+  },
+  {
+   "id": 28,
+   "units": [
+    "DA_Zoe19",
+    "DA_Camille19",
+    "DA_Illaoi19",
+    "DA_Bard19",
+    "DA_Xayah19"
+   ]
+  },
+  {
+   "id": 29,
+   "units": [
+    "DA_Gnar19",
+    "DA_Kennen19",
+    "DA_Gragas19",
+    "DA_Amumu19",
+    "DA_Aurora19"
+   ]
+  },
+  {
+   "id": 30,
+   "units": [
+    "DA_Gnar19",
+    "DA_Yunara19",
+    "DA_Gragas19",
+    "DA_Qiyana19",
+    "DA_Syndra19",
+    "DA_Vladimir19"
+   ]
+  },
+  {
+   "id": 31,
+   "units": [
+    "DA_Taric19",
+    "DA_Camille19",
+    "DA_Ezreal19",
+    "DA_Senna19",
+    "DA_Tibbers19",
+    "DA_DrMundo19"
+   ]
+  },
+  {
+   "id": 32,
+   "units": [
+    "DA_Sett19",
+    "DA_Zoe19",
+    "DA_RenataGlasc19",
+    "DA_Senna19",
+    "DA_Tibbers19",
+    "DA_Rell19"
+   ]
+  },
+  {
+   "id": 33,
+   "units": [
+    "DA_Varus19",
+    "DA_Zoe19",
+    "DA_Nasus19",
+    "DA_Bard19",
+    "DA_Draven19"
+   ]
+  },
+  {
+   "id": 34,
+   "units": [
+    "DA_Katarina19",
+    "DA_Yunara19",
+    "DA_Renekton19",
+    "DA_Draven19",
+    "DA_19_Ahri"
+   ]
+  },
+  {
+   "id": 35,
+   "units": [
+    "DA_Lillia19",
+    "DA_Camille19",
+    "DA_Karthus19",
+    "DA_Braum19",
+    "DA_Aurora19"
+   ]
+  },
+  {
+   "id": 36,
+   "units": [
+    "DA_Elise19",
+    "DA_Kayn19",
+    "DA_Karthus19",
+    "DA_Malzahar19",
+    "DA_Jhin19"
+   ]
+  },
+  {
+   "id": 37,
+   "units": [
+    "DA_Kennen19",
+    "DA_Karthus19",
+    "DA_Renekton19",
+    "DA_Draven19",
+    "DA_Yone19"
+   ]
+  },
+  {
+   "id": 38,
+   "units": [
+    "DA_Elise19",
+    "DA_Gragas19",
+    "DA_RenataGlasc19",
+    "DA_Draven19",
+    "DA_Graves19"
+   ]
+  },
+  {
+   "id": 39,
+   "units": [
+    "DA_Elise19",
+    "DA_Zoe19",
+    "DA_Nasus19",
+    "DA_Braum19",
+    "DA_Yone19"
+   ]
+  },
+  {
+   "id": 40,
+   "units": [
+    "DA_Gnar19",
+    "DA_Kennen19",
+    "DA_Ezreal19",
+    "DA_RenataGlasc19",
+    "DA_Evelynn19",
+    "DA_Locke19"
+   ]
+  }
+ ]
+}
