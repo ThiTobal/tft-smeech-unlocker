@@ -110,7 +110,7 @@ export function findBoards(data: SmeechData, input: FindInput): FindOutput
 
 - [ ] **Step 1: Failing tests:**
   - Owned = Annie, Elise, Gnar, Kobuko, Lulu, Olaf, Viego, Briar, Mel (Ionic Spark 3, Arcanist, Juggernaut, Frontman, Pentakill 3, Hyperpop, Choreographer, Slayer, R&B = 9) → first result `buy: []`, `minBuys: 0`.
-  - Owned Lucian, Bard, Galio, Katarina, Kayn, Nasus → `minBuys: 3`, every board has `traitCount >= 9`, `buy.length === 3`.
+  - Owned Lucian, Bard, Galio, Katarina, Kayn, Nasus → `minBuys: 3` (measured with Beach Pop active at 1; re-measure once the override is set and pin that value), every board has `traitCount >= 9`, `buy.length === 3`.
   - Ranking: in `cheapest`, buyCost non-decreasing within equal buys and lock status; in `strongest`, non-increasing; boards with `locked.length === 0` come before locked at equal buys.
   - `comp` mode with `compUnits` → `compOverlap` non-increasing within equal buys/lock.
   - 12 owned units → `sell` = owned minus `units`, length ≥ 3 (Review Focus 3).
