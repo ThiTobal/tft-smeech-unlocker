@@ -85,6 +85,15 @@ function renderResults() {
   const L = T[lang];
   const st = $("status"), sub = $("status-sub"), cards = $("cards");
   if (!S.owned.length) { st.textContent = L.start; sub.textContent = L.startSub; cards.innerHTML = ""; return; }
+  st.textContent = lang === "pt" ? "Buscando…" : "Searching…";
+  const run = ++runId;
+  setTimeout(() => { if (run === runId) showResults(); }, 0);
+}
+
+let runId = 0;
+function showResults() {
+  const L = T[lang];
+  const st = $("status"), sub = $("status-sub"), cards = $("cards");
   const r = findBoards(data, { owned: S.owned, emblems: S.emblems, collabVariation: S.collab, sort: S.sort, compUnits: S.target, boardSize: S.slots, limit: 24 });
   if (r.tooFar) { st.textContent = L.far; sub.textContent = L.farSub; cards.innerHTML = `<div class="empty">${esc(L.farSub)}</div>`; return; }
   st.textContent = L.found(r.boards.length, r.minBuys!);

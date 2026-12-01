@@ -103,3 +103,44 @@ describe("findBoards", () => {
     expect(performance.now() - t0).toBeLessThan(300);
   });
 });
+
+describe("review fixes", () => {
+  test("an unknown id in unlocked is ignored, not a crash", () => {
+    expect(() => findBoards(D, { owned: SIX, unlocked: ["nope"] })).not.toThrow();
+  });
+
+  test("a full 12-unit bench is fast", () => {
+    const owned = ids("Lucian", "Bard", "Galio", "Katarina", "Kayn", "Nasus", "Ziggs", "Annie", "Elise", "Kennen", "Varus", "Taric");
+    const t0 = performance.now();
+    findBoards(D, { owned, limit: 24 });
+    expect(performance.now() - t0).toBeLessThan(300);
+  });
+
+  test("a 15-unit bench whose closest board needs 4 buys is fast", () => {
+    const owned = ids("Kayn", "Sett", "Ezreal", "K'Sante", "Yone", "Gnar", "Kennen", "Lillia", "Neeko", "Kobuko", "Elise", "Zoe", "Taric", "Varus", "Katarina");
+    const t0 = performance.now();
+    const r = findBoards(D, { owned, limit: 24 });
+    const ms = performance.now() - t0;
+    expect(r.boards.length).toBeGreaterThan(0);
+    expect(ms).toBeLessThan(300);
+  });
+});
+
+test("worst case: random 10-12 unit benches (with emblems) stay under 600 ms each", () => {
+  const all = D.champions.filter((c) => !c.excluded).map((c) => c.id);
+  const emb = D.traits.filter((t) => t.emblem).map((t) => t.id);
+  let seed = 11;
+  const rnd = () => (seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648;
+  let worst = 0;
+  for (const n of [6, 7, 8, 9, 10, 11, 12]) for (let k = 0; k < 6; k++) {
+    const o = new Set<string>();
+    while (o.size < n) o.add(all[Math.floor(rnd() * all.length)]);
+    const e = k % 2 ? [emb[Math.floor(rnd() * emb.length)], emb[Math.floor(rnd() * emb.length)]] : [];
+    if (n < 10) continue;
+    const t0 = performance.now();
+    const r = findBoards(D, { owned: [...o], emblems: e, limit: 20 });
+    worst = Math.max(worst, performance.now() - t0);
+    for (const b of r.boards) expect(b.traitCount).toBeGreaterThanOrEqual(9);
+  }
+  expect(worst).toBeLessThan(600);
+});

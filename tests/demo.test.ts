@@ -15,7 +15,12 @@ test("built demo renders 3-buy boards for its sample Jazz opener", () => {
   const g: any = globalThis;
   g.document = { getElementById: el, documentElement: { lang: "" } };
   g.localStorage = { getItem: () => null, setItem() {} };
+  const timers: Function[] = [];
+  const realTimeout = g.setTimeout;
+  g.setTimeout = (f: Function) => timers.push(f);
   new Function(script)();
+  while (timers.length) timers.shift()!();
+  g.setTimeout = realTimeout;
   expect(el("status").textContent).toBe("Closest boards: 3 units to find");
   expect(el("cards").innerHTML).toContain("Buy 3");
   expect(el("picker").innerHTML).toContain("Lucian");

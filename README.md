@@ -27,7 +27,7 @@ const result = findBoards(data, {
 });
 // result.boards[i]: units, buy, sell, buyCost, traits, traitCount, placement (emblem → unit),
 //                   locked (champions to buy that are still locked, with their unlock text EN/PT), compOverlap
-// result.minBuys, result.tooFar, result.searchedBuys
+// result.minBuys, result.tooFar, result.searchedBuys, result.fillCut
 ```
 
 Ids are MetaTFT api names (`DA_<Name>19`), so MetaTFT's CDN icons map directly. Champion and trait names are in the data in EN and PT (Riot's PT names).
@@ -40,7 +40,8 @@ Ids are MetaTFT api names (`DA_<Name>19`), so MetaTFT's CDN icons map directly. 
 - **Locked champions:** owned or `unlocked` ones count as unlocked. Others can be suggested but are tagged with their unlock condition and ranked after unlocked-only boards.
 - **Never suggested:** Smeech, Sona, Baron Nashor (2 slots, separate chain). The two Akalis exclude each other.
 - **Ranking (every mode):** fewest units to buy → unlocked-only first → mode (`cheapest`: lowest gold of units to buy, one copy each; `strongest`: highest; `comp`: most units shared with `compUnits`, then cheapest) → more active traits → alphabetical.
-- **4-buy cap (`MAX_BUYS`):** boards needing more than 4 units to buy aren't searched; `tooFar: true` means "add more units first". With 5+ owned units a search takes ~50–120 ms on desktop; at 6 buys it would take ~15 s and return tens of thousands of boards. Run it in a Web Worker so typing stays smooth on phones.
+- **4-buy cap (`MAX_BUYS`):** boards needing more than 4 units to buy aren't searched; `tooFar: true` means "add more units first". The closest level is always searched in full (exact). If it has fewer boards than `limit`, the next level is added only when it fits a fixed step budget (`FILL_BUDGET`); otherwise `fillCut: true`.
+- **Speed (desktop, Bun):** coherent benches of 6–15 units take well under 300 ms; the worst random 10–12-unit bench with emblems takes ~0.4 s. Run it in a Web Worker (or at least after the UI has painted, as the demo does) so taps stay smooth on phones.
 
 ## Commands (Bun 1.4)
 
