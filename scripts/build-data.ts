@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import type { Champion, CollabVariation, SmeechData, Trait } from "../src/types";
 
 const raw = (f: string) => JSON.parse(readFileSync(new URL(`../data/raw/${f}`, import.meta.url), "utf8"));
-const snap = raw("metatft-pbe-snapshot.json");
+const snap = raw("metatft-live-snapshot.json");
 const cheat: any[] = raw("cheatsheet-champions.json");
 const collabRaw = raw("collab-variations.json");
 const ov = raw("overrides.json");

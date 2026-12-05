@@ -1,8 +1,8 @@
 {
-"source": "data.metatft.com/lookups/TFTSet19_pbe_en_us.json + _pt_br.json",
-"release": "rls-19.1.0.6045507.Set19.Shipping.pbe",
-"generated": "2026-11-28T00:37:04.046Z",
-"fetched": "2026-11-30",
+"source": "data.metatft.com/lookups/TFTSet19_latest_en_us.json + _pt_br.json (19.1 live build; the _pbe_ file is 19.2 PBE since Dec 4)",
+"release": "rls-19.1.0.6056524.Set19.Shipping",
+"generated": "2026-12-01T09:41:07.660Z",
+"fetched": "2026-12-05",
 "traits": [
 ["DA_Akali_TrueDamage19_UniqueTrait","Freestyle","Freestyle","unique","1"],
 ["DA_Alistar19_UniqueTrait","Country","Country","unique","1"],
@@ -50,7 +50,7 @@
 ["DA_Prodigy19","Prodigy","Prodígio","class","2/3/4/5"],
 ["DA_Renegade19","Renegade","Renegado","class","2/3/4/5"],
 ["DA_RnB19","R&B","R&B","origin","1/2"],
-["DA_Swiftstriker19","Swiftstriker","Percussionista Veloz","class","2/3/4/5"],
+["DA_Swiftstriker19","Swiftstriker","Acelerado","class","2/3/4/5"],
 ["DA_Trickshot19","Trickshot","Disparador Elusivo","class","2/3/4"],
 ["DA_TrueDamage19","True Damage","True Damage","origin","3/3/5/5/5/5"],
 ["DA_Virtuosos19","Classical","Música Clássica","origin","2/4/6"]

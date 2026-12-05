@@ -57,7 +57,7 @@ All in `data/raw/`; the build fails loudly on unknown names or missing breakpoin
 
 | File | Source |
 |---|---|
-| `metatft-pbe-snapshot.json` | `data.metatft.com/lookups/TFTSet19_<queue>_en_us.json` + `_pt_br.json` (traits with first breakpoint, `DA_` shop units, emblem traits). Switch from `pbe` to live after Dec 2. |
+| `metatft-live-snapshot.json` | `data.metatft.com/lookups/TFTSet19_latest_en_us.json` + `_pt_br.json` (traits with first breakpoint, `DA_` shop units, emblem traits). `latest` = the build on live servers (19.1); `pbe` = the next patch on PBE. |
 | `cheatsheet-champions.json` | Unlock conditions (EN/PT) from the Set 19 cheat sheet's `data/champions.json`. |
 | `collab-variations.json` | metatft.com/collab?set=TFTSet19 |
 | `overrides.json` | Hand fixes: Beach Pop activates at 3 (MetaTFT has a placeholder), Smeech's current condition, exclusions. |
@@ -68,8 +68,9 @@ All in `data/raw/`; the build fails loudly on unknown names or missing breakpoin
 - Sort "comp": pass each comp's final board from tftlab's database as `compUnits`.
 - Hosting and routing.
 
-## Open items
+## Status
 
-- Recheck on live 19.1 (Dec 2): Collab variations, Smeech's condition, Beach Pop breakpoint, emblem list (game data has a Pentakill emblem).
+- Data: 19.1 live build (`rls-19.1.0.6056524`). Collab variations, Smeech's condition, the Beach Pop breakpoint (3) and the emblem list were checked against live 19.1 by Tobsss on Dec 5. The game data includes a Pentakill Emblem.
+- Recheck on every patch (19.2: Dec 15).
 
 Not endorsed by Riot Games. Game data via MetaTFT.

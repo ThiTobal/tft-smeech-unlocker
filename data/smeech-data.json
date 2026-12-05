@@ -1,6 +1,6 @@
 {
- "release": "rls-19.1.0.6045507.Set19.Shipping.pbe",
- "generated": "2026-11-28T00:37:04.046Z",
+ "release": "rls-19.1.0.6056524.Set19.Shipping",
+ "generated": "2026-12-01T09:41:07.660Z",
  "traits": [
   {
    "id": "DA_Akali_TrueDamage19_UniqueTrait",
@@ -426,7 +426,7 @@
    "id": "DA_Swiftstriker19",
    "name": {
     "en": "Swiftstriker",
-    "pt": "Percussionista Veloz"
+    "pt": "Acelerado"
    },
    "minUnits": 2,
    "unique": false,

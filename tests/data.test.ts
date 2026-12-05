@@ -84,3 +84,10 @@ describe("smeech-data.json", () => {
     }
   });
 });
+
+test("data is the 19.1 live build, not PBE", () => {
+  const d = load();
+  expect(d.release).toStartWith("rls-19.1.");
+  expect(d.release).not.toContain("pbe");
+  expect(d.traits.find((t) => t.id === "DA_Swiftstriker19")!.name.pt).toBe("Acelerado");
+});
